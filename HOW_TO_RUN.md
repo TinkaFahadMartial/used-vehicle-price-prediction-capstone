@@ -6,7 +6,7 @@ A step-by-step guide for running the **Used Vehicle Price Predictor** Streamlit 
 > need the dataset or to run the notebook. You only need Python + the libraries, then
 > launch the app. Works on Windows, Mac, and Linux.
 
-**Repository:** https://github.com/tf254430-max/used-vehicle-price-prediction-capstone
+**Repository:** https://github.com/TinkaFahadMartial/used-vehicle-price-prediction-capstone
 
 ---
 
@@ -22,7 +22,7 @@ A step-by-step guide for running the **Used Vehicle Price Predictor** Streamlit 
 
 **Or, with Git installed:**
 ```
-git clone https://github.com/tf254430-max/used-vehicle-price-prediction-capstone.git
+git clone https://github.com/TinkaFahadMartial/used-vehicle-price-prediction-capstone.git
 ```
 
 ## Step 3 — Open a terminal inside the project folder

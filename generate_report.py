@@ -41,7 +41,7 @@ author_para.add_run('Predictive Analytics Capstone — May 2026')
 repo_para = doc.add_paragraph()
 repo_para.alignment = WD_ALIGN_PARAGRAPH.CENTER
 repo_run = repo_para.add_run(
-    'GitHub: https://github.com/tf254430-max/used-vehicle-price-prediction-capstone'
+    'GitHub: https://github.com/TinkaFahadMartial/used-vehicle-price-prediction-capstone'
 )
 repo_run.font.size = Pt(10)
 repo_run.font.color.rgb = RGBColor(0x55, 0x55, 0x55)
@@ -360,7 +360,7 @@ doc.add_paragraph(
 # Appendix ------------------------------------------------------------
 doc.add_heading('Appendix — Repository contents', level=1)
 doc.add_paragraph(
-    "GitHub repository: https://github.com/tf254430-max/used-vehicle-price-prediction-capstone"
+    "GitHub repository: https://github.com/TinkaFahadMartial/used-vehicle-price-prediction-capstone"
 )
 doc.add_paragraph("Key files in the repository:")
 for item in [

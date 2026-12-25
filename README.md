@@ -6,22 +6,25 @@
 > Cavendish University Uganda — May 2026
 
 **Authors:**
-- **Tinka Fahad** — Student ID: 254430
-- **Tugume Andrew**— Student ID: 204506
+- **[Tinka Fahad](https://tinkafahadmartial.github.io)** (project lead: design and modelling)
+- **Tugume Andrew**
 
 ---
 
 ## Summary
 
-This capstone develops three regression models — Simple Linear, Polynomial (degree 2), and Random Forest — to predict the resale price of used vehicles, using the CarDekho India dataset (8,128 listings; 7,857 after cleaning). Random Forest Regression achieves the best performance and is identified as the best model for the problem.
+This capstone develops four regression models — Simple Linear, Multiple Linear, Polynomial (degree 2), and Random Forest — to predict the resale price of used vehicles, using the CarDekho India dataset (8,128 listings; 7,857 after cleaning). Random Forest Regression achieves the best performance and is identified as the best model for the problem.
 
 The methodology is framed for direct application to **Uganda's used-vehicle market**, which shares structural features with India's market: right-hand-drive configuration, dominant Japanese manufacturers (Maruti-Suzuki, Toyota, Honda, Hyundai), and strong import-driven price formation. A Streamlit web application demonstrates the trained model for end-users.
 
 ## Headline results (held-out test set)
 
+![Model comparison](fig_model_comparison.png)
+
 | Model | R² | RMSE (INR) | MAE (INR) |
 |---|---|---|---|
 | Simple Linear (age only) | 0.175 | 723,055 | 382,268 |
+| Multiple Linear | 0.799 | 357,181 | 202,781 |
 | Polynomial degree 2 (4 features) | 0.847 | 311,945 | 181,319 |
 | **Random Forest (11 features)** | **0.969** | **140,173** | **72,069** |
 
@@ -35,11 +38,11 @@ Random Forest wins by a large margin: it handles categorical features (manufactu
 - `app.py` — Streamlit web application
 - `generate_report.py` — Generates the Word report locally (not committed to this repository)
 - `vehicles_clean.csv` — Cleaned dataset (output of notebook)
-- `model_comparison.csv` — Final metrics for all three models
+- `model_comparison.csv` — Final metrics for all four models
 - `rf_pipeline.joblib` — Trained Random Forest pipeline
 - `ui_metadata.json` — UI dropdown options
 - `requirements.txt` — Python dependencies (minimum versions tested)
-- `figures/` — All generated visualisations
+- `fig_*.png` — All generated visualisations
 
 ## How to reproduce
 
@@ -94,5 +97,5 @@ streamlit run app.py
 ---
 
 ## Contact
-- **Tinka Fahad** — Student ID 254430 — Cavendish University Uganda
-- **Tugume Andrew** — Student ID 240506 - Cavendish University Uganda
+- **Tinka Fahad** — Cavendish University Uganda
+- **Tugume Andrew** - Cavendish University Uganda
